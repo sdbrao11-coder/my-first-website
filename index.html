@@ -1,39 +1,428 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My First Website</title>
-    <style>
-        body {
-            background-color: lightblue;
-            text-align: center;
-            font-family: Arial;
-            padding: 50px;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S.D. Bonthu | Engineering & Projects Leader</title>
+<meta name="description" content="Professional portfolio of S.D. Bonthu, Engineering, Projects and Manufacturing Leader with 28+ years of FMCG experience.">
 
-        h1 {
-            color: darkblue;
-        }
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
 
-        button {
-            padding: 12px 25px;
-            background: blue;
-            color: white;
-            border: none;
-            border-radius: 8px;
-        }
-    </style>
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+    color: #263445;
+    background: #f4f7fb;
+}
+
+header {
+    background: #10243e;
+    color: white;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #48c6ef;
+}
+
+.hero {
+    background: linear-gradient(120deg, #10243e, #175b83);
+    color: white;
+    padding: 90px 8%;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
+.hero h2 {
+    color: #48c6ef;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 800px;
+    font-size: 17px;
+}
+
+.btn {
+    display: inline-block;
+    background: #00a6c7;
+    color: white;
+    padding: 12px 25px;
+    margin: 25px 10px 0 0;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #087d9b;
+}
+
+section {
+    padding: 65px 8%;
+}
+
+.section-title {
+    color: #10243e;
+    font-size: 29px;
+    margin-bottom: 25px;
+    border-bottom: 3px solid #00a6c7;
+    display: inline-block;
+}
+
+.profile {
+    background: white;
+}
+
+.profile p {
+    max-width: 1050px;
+    font-size: 16px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    margin-top: 35px;
+}
+
+.stat {
+    background: #10243e;
+    color: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.stat h2 {
+    color: #48c6ef;
+    font-size: 30px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 22px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+    border-top: 4px solid #00a6c7;
+}
+
+.card h3 {
+    color: #10243e;
+    margin-bottom: 12px;
+}
+
+.experience {
+    background: white;
+}
+
+.experience-item {
+    padding: 20px;
+    border-left: 4px solid #00a6c7;
+    margin-bottom: 20px;
+    background: #f4f7fb;
+}
+
+.experience-item h3 {
+    color: #10243e;
+}
+
+.skills {
+    background: #edf3f8;
+}
+
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skill-list span {
+    background: #10243e;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 25px;
+    font-size: 14px;
+}
+
+.contact {
+    background: #10243e;
+    color: white;
+}
+
+.contact h2 {
+    color: white;
+}
+
+.contact a {
+    color: #48c6ef;
+    text-decoration: none;
+}
+
+footer {
+    background: #09182a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 13px;
+}
+
+@media(max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+    nav {
+        text-align: center;
+    }
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+    .hero h1 {
+        font-size: 32px;
+    }
+    .hero {
+        padding: 65px 7%;
+    }
+}
+</style>
 </head>
+
 <body>
 
-    <h1>Welcome to My Website!</h1>
+<header>
+    <div class="logo">S.D. BONTHU</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#profile">Profile</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Expertise</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
 
-    <p>Hello! This is my first website
-    created using GitHub Pages.</p>
+<div class="hero" id="home">
+    <h1>S.D. BONTHU</h1>
+    <h2>Senior Manager – Projects | Engineering Head | Plant Engineering Leader</h2>
+    <p><strong>28+ Years of Professional Experience | Ex-Hindustan Unilever | Currently with RSPL Group</strong></p>
+    <br>
+    <p>
+        Engineering, Projects and Manufacturing Leader with extensive
+        experience in FMCG, Hygiene Care, Food, Beverage, Personal Care
+        and Home Care industries. Specialized in Greenfield and Brownfield
+        Projects, CAPEX Management, Plant Engineering, Manufacturing
+        Excellence and Operational Performance.
+    </p>
 
-    <button onclick="alert('Welcome!')">
-        Click Me
-    </button>
+    <a href="#projects" class="btn">Explore My Projects</a>
+    <a href="resume.pdf" class="btn" target="_blank">Download Resume</a>
+</div>
+
+<section class="profile" id="profile">
+    <h2 class="section-title">Professional Profile</h2>
+    <p>
+        A seasoned Engineering and Projects professional with over 28 years
+        of experience in leading engineering, manufacturing operations,
+        plant maintenance, utilities and large-scale capital projects.
+        Associated with leading organizations including Hindustan Unilever
+        Limited and RSPL Group.
+        <br><br>
+        Strong track record in project conceptualization, feasibility,
+        engineering design, vendor management, installation,
+        commissioning, plant capacity enhancement and cost optimization.
+        Experienced in managing multidisciplinary teams and delivering
+        complex projects safely, within budget and timelines.
+    </p>
+
+    <div class="stats">
+        <div class="stat">
+            <h2>28+</h2>
+            <p>Years Experience</p>
+        </div>
+        <div class="stat">
+            <h2>₹550 Cr+</h2>
+            <p>CAPEX Projects Delivered</p>
+        </div>
+        <div class="stat">
+            <h2>FMCG</h2>
+            <p>Industry Experience</p>
+        </div>
+        <div class="stat">
+            <h2>HUL</h2>
+            <p>Former Organization</p>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">Major Projects & Achievements</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>₹250 Cr – Greenfield Detergent Factory</h3>
+            <p>
+                Hindustan Unilever Limited. Development of a new
+                manufacturing facility including civil infrastructure,
+                process plant, utilities, warehouse, boiler house,
+                electrical systems and commissioning.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>₹230 Cr – Plant Capacity Enhancement</h3>
+            <p>
+                HUL Haldia detergent manufacturing facility.
+                Engineering and project execution for blown powder
+                detergent capacity enhancement.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>₹45 Cr – PE Film Line</h3>
+            <p>
+                RSPL Group. Project execution for PE film manufacturing
+                line, including equipment installation, utilities
+                and commissioning.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>High-Speed Sanitary Napkin Machines</h3>
+            <p>
+                RSPL Hygiene Care Division. Installation and commissioning
+                of high-speed sanitary napkin manufacturing machinery,
+                including 1400 UPm machine project.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Manufacturing Excellence</h3>
+            <p>
+                Implementation of TPM, OEE improvement, preventive
+                maintenance, Kaizen, 5S and reliability improvement
+                initiatives across manufacturing operations.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Utilities & Infrastructure</h3>
+            <p>
+                Development and optimization of electrical systems,
+                HVAC, compressed air, boilers, chillers, ETP,
+                warehouses and plant infrastructure.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section class="experience" id="experience">
+    <h2 class="section-title">Professional Experience</h2>
+
+    <div class="experience-item">
+        <h3>RSPL Group – Senior Manager, Projects</h3>
+        <p><strong>Current Organization</strong></p>
+        <p>
+            Leading engineering projects, plant infrastructure,
+            machinery installation and commissioning, maintenance
+            excellence and manufacturing improvement initiatives
+            in Hygiene Care operations.
+        </p>
+    </div>
+
+    <div class="experience-item">
+        <h3>Hindustan Unilever Limited – Engineering & Projects</h3>
+        <p><strong>Former Organization</strong></p>
+        <p>
+            Experience across Foods, Home Care, Personal Care,
+            Ice Cream, Beverage and Hygiene Care manufacturing
+            operations, including Greenfield and Brownfield
+            capital projects and capacity enhancement.
+        </p>
+    </div>
+
+</section>
+
+<section class="skills" id="skills">
+    <h2 class="section-title">Core Competencies</h2>
+
+    <div class="skill-list">
+        <span>Greenfield Projects</span>
+        <span>Brownfield Projects</span>
+        <span>CAPEX Management</span>
+        <span>Plant Engineering</span>
+        <span>Manufacturing Operations</span>
+        <span>TPM</span>
+        <span>OEE Improvement</span>
+        <span>Lean Manufacturing</span>
+        <span>Kaizen & 5S</span>
+        <span>Maintenance Management</span>
+        <span>Utilities Management</span>
+        <span>SCADA & Automation</span>
+        <span>Project Management</span>
+        <span>HSE Management</span>
+        <span>Vendor Management</span>
+        <span>Commissioning</span>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2 class="section-title">Contact Information</h2>
+
+    <p><strong>Name:</strong> S.D. Bonthu</p>
+    <p><strong>Location:</strong> Nashik, Maharashtra, India</p>
+    <p><strong>Mobile:</strong> +91 7522813336</p>
+    <p><strong>Email:</strong>
+        <a href="mailto:sdbrao11@gmail.com">sdbrao11@gmail.com</a>
+    </p>
+    <p><strong>LinkedIn:</strong>
+        <a href="https://www.linkedin.com/in/sahebrao-bonthu-84540817/"
+        target="_blank">View LinkedIn Profile</a>
+    </p>
+
+    <a href="resume.pdf" class="btn" target="_blank">View My Resume</a>
+</section>
+
+<footer>
+    <p>© 2026 S.D. Bonthu | Professional Engineering & Projects Portfolio</p>
+    <p>Engineering Excellence | Project Leadership | Manufacturing Excellence</p>
+</footer>
 
 </body>
 </html>
